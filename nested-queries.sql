@@ -1,5 +1,4 @@
 USE northwind;
-SELECT * FROM orders;
 -- 1
 SELECT ProductName FROM products
 WHERE UnitPrice = (SELECT MAX(UnitPrice) FROM products);
@@ -20,6 +19,6 @@ WHERE employeeID = (SELECT employeeID FROM orders
 				WHERE OrderID = 10266);
                 
 -- 5
-SELECT ContactName FROM customers 
+SELECT CompanyName FROM customers 
 WHERE customerID = (SELECT customerID FROM orders
 				WHERE OrderID = 10266);
